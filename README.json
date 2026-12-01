@@ -19,7 +19,7 @@
             "open_issues": 43,
             "owner": "AbsInt",
             "repo": "CompCert",
-            "stars": 2287,
+            "stars": 2291,
             "topics": [
               "c",
               "compcert",
@@ -45,7 +45,7 @@
             "open_issues": 0,
             "owner": "jedisct1",
             "repo": "libsodium",
-            "stars": 14087,
+            "stars": 14092,
             "topics": [
               "c",
               "crypto",
@@ -67,7 +67,7 @@
             "id": 777011,
             "language": "C",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T14:05:08Z",
+            "last_commit": "2026-11-30T13:56:23Z",
             "open_issues": 58,
             "owner": "libtom",
             "repo": "libtomcrypt",
@@ -97,7 +97,7 @@
             "open_issues": 100,
             "owner": "redis",
             "repo": "hiredis",
-            "stars": 6695,
+            "stars": 6694,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:01.680Z"
@@ -135,8 +135,8 @@
             "id": 9735077,
             "language": "C",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-25T21:41:12Z",
-            "open_issues": 16,
+            "last_commit": "2026-11-30T21:07:31Z",
+            "open_issues": 12,
             "owner": "mongodb",
             "repo": "mongo-c-driver",
             "stars": 884,
@@ -161,11 +161,11 @@
             "id": 20159867,
             "language": "C",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T19:39:37Z",
-            "open_issues": 20,
+            "last_commit": "2026-12-01T05:08:17Z",
+            "open_issues": 21,
             "owner": "nothings",
             "repo": "stb",
-            "stars": 35123,
+            "stars": 35132,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:01.680Z"
@@ -186,7 +186,7 @@
             "open_issues": 10,
             "owner": "fragglet",
             "repo": "c-algorithms",
-            "stars": 3620,
+            "stars": 3622,
             "topics": [
               "algorithm",
               "c",
@@ -287,7 +287,7 @@
             "open_issues": 156,
             "owner": "ioquake",
             "repo": "ioq3",
-            "stars": 2880,
+            "stars": 2879,
             "topics": [
               "fps",
               "fps-engine",
@@ -363,11 +363,11 @@
             "id": 689344,
             "language": "C",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-29T22:27:57Z",
-            "open_issues": 2967,
+            "last_commit": "2026-12-01T07:22:39Z",
+            "open_issues": 2965,
             "owner": "libretro",
             "repo": "RetroArch",
-            "stars": 14745,
+            "stars": 14751,
             "topics": [
               "c",
               "libretro",
@@ -392,7 +392,7 @@
             "open_issues": 69,
             "owner": "slembcke",
             "repo": "Chipmunk2D",
-            "stars": 2416,
+            "stars": 2417,
             "topics": [
               "2d",
               "2d-physics",
@@ -464,7 +464,7 @@
             "open_issues": 94,
             "owner": "attractivechaos",
             "repo": "klib",
-            "stars": 4755,
+            "stars": 4753,
             "topics": [
               "algorithm",
               "avl-tree",
@@ -494,7 +494,7 @@
             "open_issues": 129,
             "owner": "fogleman",
             "repo": "Craft",
-            "stars": 11154,
+            "stars": 11156,
             "topics": [
               "c",
               "game",
@@ -613,8 +613,8 @@
             "id": 1139119,
             "language": "C",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-25T20:40:12Z",
-            "open_issues": 29,
+            "last_commit": "2026-11-30T14:37:54Z",
+            "open_issues": 28,
             "owner": "json-c",
             "repo": "json-c",
             "stars": 3301,
@@ -663,11 +663,11 @@
                     "id": 5414488,
                     "language": "C",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-28T20:23:15Z",
-                    "open_issues": 2,
+                    "last_commit": "2026-11-30T17:58:40Z",
+                    "open_issues": 4,
                     "owner": "cesanta",
                     "repo": "mongoose",
-                    "stars": 13160,
+                    "stars": 13163,
                     "topics": [
                       "embedded",
                       "http",
@@ -700,7 +700,7 @@
                     "open_issues": 91,
                     "owner": "irungentoo",
                     "repo": "toxcore",
-                    "stars": 8744,
+                    "stars": 8743,
                     "topics": [
                       "str8c",
                       "tox"
@@ -786,7 +786,7 @@
                     "open_issues": 1,
                     "owner": "nanomsg",
                     "repo": "nanomsg",
-                    "stars": 6306,
+                    "stars": 6307,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:01.680Z"
@@ -834,7 +834,7 @@
                     "open_issues": 23,
                     "owner": "google",
                     "repo": "gumbo-parser",
-                    "stars": 5181,
+                    "stars": 5182,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:01.680Z"
@@ -851,8 +851,8 @@
                     "id": 21287076,
                     "language": "C",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T22:53:39Z",
-                    "open_issues": 318,
+                    "last_commit": "2026-12-01T00:15:25Z",
+                    "open_issues": 320,
                     "owner": "aws",
                     "repo": "s2n-tls",
                     "stars": 4795,
@@ -1049,11 +1049,11 @@
                     "id": 24107001,
                     "language": "C",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-28T20:34:30Z",
-                    "open_issues": 386,
+                    "last_commit": "2026-11-30T22:27:16Z",
+                    "open_issues": 387,
                     "owner": "open-mpi",
                     "repo": "ompi",
-                    "stars": 2680,
+                    "stars": 2681,
                     "topics": [
                       "c",
                       "fortran",
@@ -1077,8 +1077,8 @@
                     "id": 5889454,
                     "language": "C",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-17T11:53:39Z",
-                    "open_issues": 67,
+                    "last_commit": "2026-12-01T00:05:23Z",
+                    "open_issues": 61,
                     "owner": "laurikari",
                     "repo": "tre",
                     "stars": 927,
@@ -1326,7 +1326,7 @@
                     "open_issues": 88,
                     "owner": "ThrowTheSwitch",
                     "repo": "Unity",
-                    "stars": 5475,
+                    "stars": 5479,
                     "topics": [
                       "c",
                       "unit-testing"
@@ -1458,7 +1458,7 @@
                 "open_issues": 161,
                 "owner": "joaotavora",
                 "repo": "yasnippet",
-                "stars": 2969,
+                "stars": 2971,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:58:01.680Z"
@@ -1479,7 +1479,7 @@
                 "open_issues": 8,
                 "owner": "flycheck",
                 "repo": "flycheck",
-                "stars": 2538,
+                "stars": 2539,
                 "topics": [
                   "emacs",
                   "flycheck",
@@ -1536,10 +1536,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-29T11:58:55Z",
-                "open_issues": 1204,
+                "open_issues": 1207,
                 "owner": "mpv-player",
                 "repo": "mpv",
-                "stars": 38360,
+                "stars": 38380,
                 "topics": [
                   "audio",
                   "c",
@@ -1568,7 +1568,7 @@
                 "open_issues": 549,
                 "owner": "google",
                 "repo": "sanitizers",
-                "stars": 12540,
+                "stars": 12541,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:58:01.680Z"
@@ -1589,7 +1589,7 @@
                 "open_issues": 241,
                 "owner": "include-what-you-use",
                 "repo": "include-what-you-use",
-                "stars": 4793,
+                "stars": 4792,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:58:01.680Z"
@@ -1679,10 +1679,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-29T11:58:55Z",
-                "open_issues": 1204,
+                "open_issues": 1207,
                 "owner": "mpv-player",
                 "repo": "mpv",
-                "stars": 38360,
+                "stars": 38380,
                 "topics": [
                   "audio",
                   "c",
@@ -1708,7 +1708,7 @@
                 "language": "C",
                 "license": "MIT",
                 "last_commit": "2026-11-25T04:30:04Z",
-                "open_issues": 292,
+                "open_issues": 293,
                 "owner": "libuv",
                 "repo": "libuv",
                 "stars": 27361,
@@ -1738,10 +1738,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-29T19:19:28Z",
-                "open_issues": 620,
+                "open_issues": 622,
                 "owner": "libgit2",
                 "repo": "libgit2",
-                "stars": 10660,
+                "stars": 10662,
                 "topics": [
                   "c",
                   "dvcs",
@@ -1765,11 +1765,11 @@
                 "id": 16309670,
                 "language": "C++",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-29T17:24:28Z",
+                "last_commit": "2026-11-30T01:02:42Z",
                 "open_issues": 107,
                 "owner": "gperftools",
                 "repo": "gperftools",
-                "stars": 8993,
+                "stars": 8994,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:58:01.680Z"
@@ -1790,7 +1790,7 @@
                 "open_issues": 849,
                 "owner": "libimobiledevice",
                 "repo": "libimobiledevice",
-                "stars": 8397,
+                "stars": 8400,
                 "topics": [
                   "c",
                   "ios",
@@ -1814,10 +1814,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T05:39:58Z",
-                "open_issues": 211,
+                "open_issues": 212,
                 "owner": "madler",
                 "repo": "zlib",
-                "stars": 7277,
+                "stars": 7286,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:58:01.680Z"
@@ -1834,11 +1834,11 @@
                 "id": 912896,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T02:29:52Z",
-                "open_issues": 87,
+                "last_commit": "2026-12-01T03:46:37Z",
+                "open_issues": 85,
                 "owner": "liuliu",
                 "repo": "ccv",
-                "stars": 7254,
+                "stars": 7255,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:58:01.680Z"
@@ -1901,7 +1901,7 @@
                 "open_issues": 138,
                 "owner": "andrewrk",
                 "repo": "libsoundio",
-                "stars": 2113,
+                "stars": 2112,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:58:01.680Z"
@@ -1965,8 +1965,8 @@
                 "id": 1855590,
                 "language": "C",
                 "license": "MIT",
-                "last_commit": "2026-11-22T16:30:37Z",
-                "open_issues": 124,
+                "last_commit": "2026-12-01T04:09:19Z",
+                "open_issues": 123,
                 "owner": "alanxz",
                 "repo": "rabbitmq-c",
                 "stars": 1862,
@@ -1990,7 +1990,7 @@
                 "language": "C",
                 "license": "BSD-2-Clause",
                 "last_commit": "2026-11-09T12:16:54Z",
-                "open_issues": 113,
+                "open_issues": 116,
                 "owner": "vstakhov",
                 "repo": "libucl",
                 "stars": 1746,
@@ -2281,7 +2281,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T23:06:59.826Z",
+    "last_updated": "2026-12-01T07:42:31.437Z",
     "original_repository_info": {
       "archived": false,
       "description": "C 资源大全中文版，包括了：构建系统、编译器、数据库、加密、初中高的教程/指南、书籍、库等。",
@@ -2293,7 +2293,7 @@
       "open_issues": 1,
       "owner": "jobbole",
       "repo": "awesome-c-cn",
-      "stars": 6678,
+      "stars": 6679,
       "topics": []
     },
     "original_repository_sha": "a1fb60e5a0095f8dcd80fc9fb76f695dbc39b0df",
